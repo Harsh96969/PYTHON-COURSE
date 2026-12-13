@@ -1,0 +1,11 @@
+employee_id,name,date,status,login_time,logout_time,hours_worked,department
+E001,Asha Patel,2026-12-01,present,09:05,17:15,,Engineering
+E001,Asha Patel,2026-12-02,present,09:28,17:00,,Engineering
+E001,Asha Patel,2026-12-03,absent,,,,Engineering
+E002,Rahul Shah,2026-12-01,present,08:55,17:10,,Sales
+E002,Rahul Shah,2026-12-02,present,09:00,15:30,,Sales
+E002,Rahul Shah,2026-12-03,present,09:10,17:20,,Sales
+E003,Meera Iyer,2026-12-01,present,,,6.5,HR
+E003,Meera Iyer,2026-12-02,leave,,,,HR
+E003,Meera Iyer,2026-12-03,present,,,8,HR
+,Invalid Employee,2026-12-03,present,09:00,17:00,,HR
