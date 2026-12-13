@@ -1,0 +1,6 @@
+INFO:root:Operation is done
+INFO:root:Demo1
+INFO:root:Operation is done
+INFO:root:Demo1
+WARNING:root:Failed - User input pin 22 is not matched
+INFO:root:Success pin is matched - 2

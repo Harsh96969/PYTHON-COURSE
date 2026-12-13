@@ -1,0 +1,22 @@
+
+=======================================================
+PRODUCT COMPLIANCE TESTING LOG
+=======================================================
+Company: ABC Technologies Pvt Ltd
+Product: Switch
+Product Type: Switch
+Model: ab123
+Serial Number: aqs24fr4
+Quantity: 1
+Laboratory: Lament
+Test Type: 1
+Submission Date: 11/2/2003
+Expected Completion: 13/2/2003
+Lab Cost: Rs. 10000.0
+Transport Cost: Rs. 2000.0
+Additional Cost: Rs. 1000.0
+TOTAL COST: Rs. 13000.00
+Status: Submitted
+Result: Pending
+Record Created: 2026-12-12 09:28:56.107023
+=======================================================
