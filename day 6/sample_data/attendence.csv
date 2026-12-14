@@ -1,0 +1,37 @@
+employee_id,employee_name,date,status,login_time,logout_time,hours_worked,department
+EMP001, Aarav Sharma ,2026-11-02,present,08:55,17:30,,Engineering
+EMP001,Aarav Sharma,2026-11-03,Present,09:00,17:45,,Engineering
+EMP001,Aarav Sharma,2026-11-04,Present,08:50,17:20,,Engineering
+EMP002,Priya Nair,2026-11-02,LATE,09:25,18:00,,Engineering
+EMP002,Priya Nair,2026-11-03,Present,09:00,15:30,,Engineering
+EMP002,Priya Nair,2026-11-04,Present,08:55,17:30,,Engineering
+EMP003,Rohan Verma,2026-11-02,Absent,,,,Operations
+EMP003,Rohan Verma,2026-11-03,Absent,,,,Operations
+EMP003,Rohan Verma,2026-11-04,Present,09:00,17:00,,Operations
+EMP004,Sneha Kulkarni,2026-11-02,Leave,,,,HR
+EMP004,Sneha Kulkarni,2026-11-03,Leave,,,,HR
+EMP004,Sneha Kulkarni,2026-11-04,Leave,,,,HR
+EMP005,Vikram Rao,2026-11-02,Present,09:00,17:30,8.5,Finance
+EMP005,Vikram Rao,2026-11-03,Present,09:05,17:35,,Finance
+EMP005,Vikram Rao,2026-11-04,Leave,,,,Finance
+EMP006,Ananya Iyer,2026-11-02,Present,08:45,17:15,,
+EMP006,Ananya Iyer,2026-11-03,Present,08:50,17:20,,
+EMP006,Ananya Iyer,2026-11-04,Present,08:55,17:10,,
+EMP007,Karthik Menon,2026-11-02,Late,09:40,18:10,,Sales
+EMP007,Karthik Menon,2026-11-03,Absent,,,,Sales
+EMP007,Karthik Menon,2026-11-04,Late,09:15,16:00,,Sales
+EMP008,Meera Joshi,2026-11-02,Present,09:00,18:00,9.0,Marketing
+EMP008,Meera Joshi,2026-11-03,Present,09:00,17:30,,Marketing
+EMP008,Meera Joshi,2026-11-04,Present,09:00,17:45,,Marketing
+EMP009,Siddharth Das,2026-11-02,Present,08:55,17:30,,IT Support
+EMP009,Siddharth Das,2026-11-03,Present,09:00,17:30,,IT Support
+EMP009,Siddharth Das,2026-11-04,Absent,,,,IT Support
+EMP010,Neha Gupta,2026-11-02,Present,09:00,17:30,,Product
+EMP010,Neha Gupta,2026-11-03,Present,08:50,17:20,,Product
+EMP010,Neha Gupta,2026-11-04,Present,08:55,17:25,,Product
+EMP011,Arjun Malhotra,2026-11-02,Present,09:00,17:30,,Engineering
+EMP011,Arjun Malhotra,2026-11-02,Present,09:10,17:40,,Engineering
+,Missing ID,2026-11-02,Present,09:00,17:00,,Engineering
+EMP012,Invalid Time User,2026-11-02,Present,17:30,09:00,,Engineering
+EMP013,Bad Status User,2026-11-02,HalfDay,09:00,13:00,,Engineering
+EMP014,Negative Hours User,2026-11-02,Present,09:00,17:00,-3.5,Engineering

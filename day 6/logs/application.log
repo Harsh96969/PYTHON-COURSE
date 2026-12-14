@@ -1,0 +1,97 @@
+2026-12-14 14:09:52 | INFO     | employee_attendance_analyzer | Application started. Input file: C:\Users\harshk3\OneDrive - Cisco\Desktop\project\project\kal\sample_data\attendence.csv
+2026-12-14 14:09:52 | INFO     | employee_attendance_analyzer | Attempting to load attendance file: C:\Users\harshk3\OneDrive - Cisco\Desktop\project\project\kal\sample_data\attendence.csv
+2026-12-14 14:09:52 | INFO     | employee_attendance_analyzer | Successfully loaded 36 raw records from C:\Users\harshk3\OneDrive - Cisco\Desktop\project\project\kal\sample_data\attendence.csv
+2026-12-14 14:09:52 | INFO     | employee_attendance_analyzer | Starting validation on 36 attendance records.
+2026-12-14 14:09:52 | WARNING  | employee_attendance_analyzer | Row 33 flagged as duplicate for employee 'EMP011' on 2026-11-02
+2026-12-14 14:09:52 | WARNING  | employee_attendance_analyzer | Row 33 invalid: Duplicate attendance record for employee 'EMP011' on 2026-11-02
+2026-12-14 14:09:52 | WARNING  | employee_attendance_analyzer | Row 34 invalid: Missing employee_id
+2026-12-14 14:09:52 | WARNING  | employee_attendance_analyzer | Row 35 invalid: Logout time (09:00) is earlier than login time (17:30)
+2026-12-14 14:09:52 | WARNING  | employee_attendance_analyzer | Row 36 invalid: Unsupported attendance status: 'HalfDay'
+2026-12-14 14:09:52 | WARNING  | employee_attendance_analyzer | Row 37 invalid: Invalid or negative hours_worked: '-3.5'
+2026-12-14 14:09:52 | INFO     | employee_attendance_analyzer | Validation complete: 31 valid records, 5 invalid records.
+2026-12-14 14:09:52 | INFO     | employee_attendance_analyzer | Calculated summary metrics for 11 employees.
+2026-12-14 14:09:52 | INFO     | employee_attendance_analyzer | Identified 13 total attendance exceptions.
+2026-12-14 14:09:52 | INFO     | employee_attendance_analyzer | Generated CSV reports in C:\Users\harshk3\OneDrive - Cisco\Desktop\project\project\kal\output
+2026-12-14 14:09:52 | INFO     | employee_attendance_analyzer | Generated Excel summary report: C:\Users\harshk3\OneDrive - Cisco\Desktop\project\project\kal\output\employee_summary.xlsx
+2026-12-14 14:09:52 | INFO     | employee_attendance_analyzer | Application completed successfully.
+2026-12-14 14:12:03 | INFO     | employee_attendance_analyzer | Application started. Input file: c:\Users\harshk3\OneDrive - Cisco\Desktop\project\project\kal\sample_data\attendance_90_days.csv
+2026-12-14 14:12:03 | INFO     | employee_attendance_analyzer | Attempting to load attendance file: c:\Users\harshk3\OneDrive - Cisco\Desktop\project\project\kal\sample_data\attendance_90_days.csv
+2026-12-14 14:12:03 | INFO     | employee_attendance_analyzer | Successfully loaded 1016 raw records from c:\Users\harshk3\OneDrive - Cisco\Desktop\project\project\kal\sample_data\attendance_90_days.csv
+2026-12-14 14:12:03 | INFO     | employee_attendance_analyzer | Starting validation on 1016 attendance records.
+2026-12-14 14:12:03 | WARNING  | employee_attendance_analyzer | Row 1010 flagged as duplicate for employee 'EMP010' on 2026-08-19
+2026-12-14 14:12:03 | WARNING  | employee_attendance_analyzer | Row 1010 invalid: Duplicate attendance record for employee 'EMP010' on 2026-08-19
+2026-12-14 14:12:03 | WARNING  | employee_attendance_analyzer | Row 1011 flagged as duplicate for employee 'EMP011' on 2026-09-16
+2026-12-14 14:12:03 | WARNING  | employee_attendance_analyzer | Row 1011 invalid: Duplicate attendance record for employee 'EMP011' on 2026-09-16
+2026-12-14 14:12:03 | WARNING  | employee_attendance_analyzer | Row 1012 invalid: Missing employee_id
+2026-12-14 14:12:03 | WARNING  | employee_attendance_analyzer | Row 1013 invalid: Missing employee_name
+2026-12-14 14:12:03 | WARNING  | employee_attendance_analyzer | Row 1014 invalid: Invalid date format: '2026-99-99'
+2026-12-14 14:12:03 | WARNING  | employee_attendance_analyzer | Row 1015 invalid: Logout time (09:00) is earlier than login time (18:00)
+2026-12-14 14:12:03 | WARNING  | employee_attendance_analyzer | Row 1016 invalid: Unsupported attendance status: 'HalfDay'
+2026-12-14 14:12:03 | WARNING  | employee_attendance_analyzer | Row 1017 invalid: Invalid or negative hours_worked: '-3.0'
+2026-12-14 14:12:03 | INFO     | employee_attendance_analyzer | Validation complete: 1008 valid records, 8 invalid records.
+2026-12-14 14:12:03 | INFO     | employee_attendance_analyzer | Calculated summary metrics for 12 employees.
+2026-12-14 14:12:03 | INFO     | employee_attendance_analyzer | Identified 162 total attendance exceptions.
+2026-12-14 14:12:03 | INFO     | employee_attendance_analyzer | Generated CSV reports in C:\Users\harshk3\OneDrive - Cisco\Desktop\project\project\kal\output
+2026-12-14 14:12:04 | INFO     | employee_attendance_analyzer | Generated Excel summary report: C:\Users\harshk3\OneDrive - Cisco\Desktop\project\project\kal\output\employee_summary.xlsx
+2026-12-14 14:12:04 | INFO     | employee_attendance_analyzer | Application completed successfully.
+2026-12-14 14:52:56 | INFO     | employee_attendance_analyzer | Calculated summary metrics for 3 employees.
+2026-12-14 14:52:56 | INFO     | employee_attendance_analyzer | Calculated summary metrics for 3 employees.
+2026-12-14 14:52:56 | INFO     | employee_attendance_analyzer | Calculated summary metrics for 3 employees.
+2026-12-14 14:52:56 | INFO     | employee_attendance_analyzer | Calculated summary metrics for 3 employees.
+2026-12-14 14:52:56 | INFO     | employee_attendance_analyzer | Identified 4 total attendance exceptions.
+2026-12-14 14:52:56 | INFO     | employee_attendance_analyzer | Attempting to load attendance file: C:\Users\harshk3\AppData\Local\Temp\pytest-of-harshk3\pytest-9\test_load_valid_csv0\attendance.csv
+2026-12-14 14:52:56 | INFO     | employee_attendance_analyzer | Successfully loaded 1 raw records from C:\Users\harshk3\AppData\Local\Temp\pytest-of-harshk3\pytest-9\test_load_valid_csv0\attendance.csv
+2026-12-14 14:52:56 | INFO     | employee_attendance_analyzer | Attempting to load attendance file: C:\Users\harshk3\AppData\Local\Temp\pytest-of-harshk3\pytest-9\test_load_valid_xlsx0\attendance.xlsx
+2026-12-14 14:52:56 | INFO     | employee_attendance_analyzer | Successfully loaded 1 raw records from C:\Users\harshk3\AppData\Local\Temp\pytest-of-harshk3\pytest-9\test_load_valid_xlsx0\attendance.xlsx
+2026-12-14 14:52:56 | INFO     | employee_attendance_analyzer | Attempting to load attendance file: C:\Users\harshk3\AppData\Local\Temp\pytest-of-harshk3\pytest-9\test_load_missing_optional_col0\minimal.csv
+2026-12-14 14:52:56 | INFO     | employee_attendance_analyzer | Optional column 'hours_worked' not found; initializing as empty.
+2026-12-14 14:52:56 | INFO     | employee_attendance_analyzer | Optional column 'department' not found; initializing as empty.
+2026-12-14 14:52:56 | INFO     | employee_attendance_analyzer | Successfully loaded 1 raw records from C:\Users\harshk3\AppData\Local\Temp\pytest-of-harshk3\pytest-9\test_load_missing_optional_col0\minimal.csv
+2026-12-14 14:52:56 | INFO     | employee_attendance_analyzer | Attempting to load attendance file: C:\Users\harshk3\AppData\Local\Temp\pytest-of-harshk3\pytest-9\test_load_missing_required_col0\missing_cols.csv
+2026-12-14 14:52:56 | ERROR    | employee_attendance_analyzer | Missing required columns in 'C:\Users\harshk3\AppData\Local\Temp\pytest-of-harshk3\pytest-9\test_load_missing_required_col0\missing_cols.csv': ['employee_name', 'status', 'login_time', 'logout_time']
+2026-12-14 14:52:56 | INFO     | employee_attendance_analyzer | Attempting to load attendance file: C:\Users\harshk3\AppData\Local\Temp\pytest-of-harshk3\pytest-9\test_load_nonexistent_file_rai0\does_not_exist.csv
+2026-12-14 14:52:56 | ERROR    | employee_attendance_analyzer | Input file not found: C:\Users\harshk3\AppData\Local\Temp\pytest-of-harshk3\pytest-9\test_load_nonexistent_file_rai0\does_not_exist.csv
+2026-12-14 14:52:56 | INFO     | employee_attendance_analyzer | Attempting to load attendance file: C:\Users\harshk3\AppData\Local\Temp\pytest-of-harshk3\pytest-9\test_load_unsupported_extensio0\attendance.txt
+2026-12-14 14:52:56 | ERROR    | employee_attendance_analyzer | Unsupported file format '.txt' for file: C:\Users\harshk3\AppData\Local\Temp\pytest-of-harshk3\pytest-9\test_load_unsupported_extensio0\attendance.txt
+2026-12-14 14:52:56 | INFO     | employee_attendance_analyzer | Starting validation on 2 attendance records.
+2026-12-14 14:52:56 | WARNING  | employee_attendance_analyzer | Row 3 invalid: Missing employee_id
+2026-12-14 14:52:56 | INFO     | employee_attendance_analyzer | Validation complete: 1 valid records, 1 invalid records.
+2026-12-14 14:52:56 | INFO     | employee_attendance_analyzer | Calculated summary metrics for 1 employees.
+2026-12-14 14:52:56 | INFO     | employee_attendance_analyzer | Identified 0 total attendance exceptions.
+2026-12-14 14:52:56 | INFO     | employee_attendance_analyzer | Generated CSV reports in C:\Users\harshk3\AppData\Local\Temp\pytest-of-harshk3\pytest-9\test_generate_all_reports0
+2026-12-14 14:52:56 | INFO     | employee_attendance_analyzer | Generated Excel summary report: C:\Users\harshk3\AppData\Local\Temp\pytest-of-harshk3\pytest-9\test_generate_all_reports0\employee_summary.xlsx
+2026-12-14 14:52:57 | INFO     | employee_attendance_analyzer | Starting validation on 1 attendance records.
+2026-12-14 14:52:57 | INFO     | employee_attendance_analyzer | Validation complete: 1 valid records, 0 invalid records.
+2026-12-14 14:52:57 | INFO     | employee_attendance_analyzer | Starting validation on 1 attendance records.
+2026-12-14 14:52:57 | INFO     | employee_attendance_analyzer | Validation complete: 1 valid records, 0 invalid records.
+2026-12-14 14:52:57 | INFO     | employee_attendance_analyzer | Starting validation on 1 attendance records.
+2026-12-14 14:52:57 | INFO     | employee_attendance_analyzer | Validation complete: 1 valid records, 0 invalid records.
+2026-12-14 14:52:57 | INFO     | employee_attendance_analyzer | Starting validation on 1 attendance records.
+2026-12-14 14:52:57 | INFO     | employee_attendance_analyzer | Validation complete: 1 valid records, 0 invalid records.
+2026-12-14 14:52:57 | INFO     | employee_attendance_analyzer | Starting validation on 1 attendance records.
+2026-12-14 14:52:57 | INFO     | employee_attendance_analyzer | Validation complete: 1 valid records, 0 invalid records.
+2026-12-14 14:52:57 | INFO     | employee_attendance_analyzer | Starting validation on 1 attendance records.
+2026-12-14 14:52:57 | WARNING  | employee_attendance_analyzer | Row 2 invalid: Missing employee_id
+2026-12-14 14:52:57 | INFO     | employee_attendance_analyzer | Validation complete: 0 valid records, 1 invalid records.
+2026-12-14 14:52:57 | INFO     | employee_attendance_analyzer | Starting validation on 1 attendance records.
+2026-12-14 14:52:57 | WARNING  | employee_attendance_analyzer | Row 2 invalid: Missing date
+2026-12-14 14:52:57 | INFO     | employee_attendance_analyzer | Validation complete: 0 valid records, 1 invalid records.
+2026-12-14 14:52:57 | INFO     | employee_attendance_analyzer | Starting validation on 1 attendance records.
+2026-12-14 14:52:57 | WARNING  | employee_attendance_analyzer | Row 2 invalid: Invalid date format: 'invalid-date'
+2026-12-14 14:52:57 | INFO     | employee_attendance_analyzer | Validation complete: 0 valid records, 1 invalid records.
+2026-12-14 14:52:57 | INFO     | employee_attendance_analyzer | Starting validation on 1 attendance records.
+2026-12-14 14:52:57 | WARNING  | employee_attendance_analyzer | Row 2 invalid: Unsupported attendance status: 'WorkFromHome'
+2026-12-14 14:52:57 | INFO     | employee_attendance_analyzer | Validation complete: 0 valid records, 1 invalid records.
+2026-12-14 14:52:57 | INFO     | employee_attendance_analyzer | Starting validation on 1 attendance records.
+2026-12-14 14:52:57 | WARNING  | employee_attendance_analyzer | Row 2 invalid: Invalid login_time format: '25:99'; Missing login_time for working status; Incomplete login/logout time pair
+2026-12-14 14:52:57 | INFO     | employee_attendance_analyzer | Validation complete: 0 valid records, 1 invalid records.
+2026-12-14 14:52:57 | INFO     | employee_attendance_analyzer | Starting validation on 1 attendance records.
+2026-12-14 14:52:57 | WARNING  | employee_attendance_analyzer | Row 2 invalid: Logout time (09:00) is earlier than login time (18:00)
+2026-12-14 14:52:57 | INFO     | employee_attendance_analyzer | Validation complete: 0 valid records, 1 invalid records.
+2026-12-14 14:52:57 | INFO     | employee_attendance_analyzer | Starting validation on 1 attendance records.
+2026-12-14 14:52:57 | WARNING  | employee_attendance_analyzer | Row 2 invalid: Invalid or negative hours_worked: '-2.5'
+2026-12-14 14:52:57 | INFO     | employee_attendance_analyzer | Validation complete: 0 valid records, 1 invalid records.
+2026-12-14 14:52:57 | INFO     | employee_attendance_analyzer | Starting validation on 2 attendance records.
+2026-12-14 14:52:57 | WARNING  | employee_attendance_analyzer | Row 3 flagged as duplicate for employee 'EMP001' on 2026-11-02
+2026-12-14 14:52:57 | WARNING  | employee_attendance_analyzer | Row 3 invalid: Duplicate attendance record for employee 'EMP001' on 2026-11-02
+2026-12-14 14:52:57 | INFO     | employee_attendance_analyzer | Validation complete: 1 valid records, 1 invalid records.

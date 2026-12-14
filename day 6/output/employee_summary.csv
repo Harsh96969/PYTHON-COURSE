@@ -1,0 +1,13 @@
+employee_id,employee_name,department,total_recorded_days,total_working_days,present_days,absent_days,late_days,leave_days,total_working_hours,average_working_hours,attendance_percentage
+EMP001,Aarav Sharma,Engineering,90,84,71,10,3,6,634.68,8.58,88.1
+EMP002,Priya Nair,Engineering,90,84,70,6,8,6,668.6,8.57,92.86
+EMP003,Rohan Verma,Operations,90,90,53,37,0,0,437.25,8.25,58.89
+EMP004,Sneha Kulkarni,HR,18,0,0,0,0,18,0.0,0.0,0.0
+EMP005,Vikram Rao,Finance,90,88,84,2,2,2,737.4,8.57,97.73
+EMP006,Ananya Iyer,Unassigned,90,89,79,5,5,1,720.32,8.58,94.38
+EMP007,Karthik Menon,Sales,90,90,46,15,29,0,625.85,8.34,83.33
+EMP008,Meera Joshi,Marketing,90,88,82,3,3,2,729.06,8.58,96.59
+EMP009,Siddharth Das,IT Support,90,86,81,0,5,4,737.48,8.58,100.0
+EMP010,Neha Gupta,Product,90,84,77,1,6,6,711.66,8.57,98.81
+EMP011,Arjun Malhotra,Engineering,90,87,82,3,2,3,720.56,8.58,96.55
+EMP012,Divya Menon,Finance,90,88,77,4,7,2,720.16,8.57,95.45

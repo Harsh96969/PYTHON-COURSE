@@ -1,0 +1,163 @@
+employee_id,employee_name,department,date,exception_type,details
+EMP002,Priya Nair,Engineering,2026-08-12,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP008,Meera Joshi,Marketing,2026-08-13,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP011,Arjun Malhotra,Engineering,2026-08-13,Absent,Employee marked Absent
+EMP003,Rohan Verma,Operations,2026-08-14,Absent,Employee marked Absent
+EMP006,Ananya Iyer,Unassigned,2026-08-14,Absent,Employee marked Absent
+EMP007,Karthik Menon,Sales,2026-08-14,Absent,Employee marked Absent
+EMP007,Karthik Menon,Sales,2026-08-17,Late,"Late arrival recorded (Login: 09:25, Official: 09:00)"
+EMP007,Karthik Menon,Sales,2026-08-18,Low Working Hours,Worked 6.50 hrs (minimum expected: 7.50 hrs)
+EMP003,Rohan Verma,Operations,2026-08-19,Absent,Employee marked Absent
+EMP003,Rohan Verma,Operations,2026-08-20,Absent,Employee marked Absent
+EMP006,Ananya Iyer,Unassigned,2026-08-20,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP007,Karthik Menon,Sales,2026-08-20,Late,"Late arrival recorded (Login: 09:25, Official: 09:00)"
+EMP003,Rohan Verma,Operations,2026-08-21,Absent,Employee marked Absent
+EMP005,Vikram Rao,Finance,2026-08-21,Absent,Employee marked Absent
+EMP007,Karthik Menon,Sales,2026-08-21,Late,"Late arrival recorded (Login: 09:25, Official: 09:00)"
+EMP001,Aarav Sharma,Engineering,2026-08-24,Absent,Employee marked Absent
+EMP007,Karthik Menon,Sales,2026-08-24,Late,"Late arrival recorded (Login: 09:25, Official: 09:00)"
+EMP003,Rohan Verma,Operations,2026-08-25,Absent,Employee marked Absent
+EMP007,Karthik Menon,Sales,2026-08-28,Absent,Employee marked Absent
+EMP001,Aarav Sharma,Engineering,2026-08-31,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP002,Priya Nair,Engineering,2026-08-31,Absent,Employee marked Absent
+EMP007,Karthik Menon,Sales,2026-08-31,Late,"Late arrival recorded (Login: 09:25, Official: 09:00)"
+EMP002,Priya Nair,Engineering,2026-09-01,Absent,Employee marked Absent
+EMP003,Rohan Verma,Operations,2026-09-01,Absent,Employee marked Absent
+EMP012,Divya Menon,Finance,2026-09-01,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP010,Neha Gupta,Product,2026-09-02,Absent,Employee marked Absent
+EMP007,Karthik Menon,Sales,2026-09-03,Late,"Late arrival recorded (Login: 09:25, Official: 09:00)"
+EMP003,Rohan Verma,Operations,2026-09-04,Absent,Employee marked Absent
+EMP008,Meera Joshi,Marketing,2026-09-04,Absent,Employee marked Absent
+EMP010,Neha Gupta,Product,2026-09-04,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP003,Rohan Verma,Operations,2026-09-07,Absent,Employee marked Absent
+EMP007,Karthik Menon,Sales,2026-09-07,Late,"Late arrival recorded (Login: 09:25, Official: 09:00)"
+EMP002,Priya Nair,Engineering,2026-09-08,Absent,Employee marked Absent
+EMP007,Karthik Menon,Sales,2026-09-08,Absent,Employee marked Absent
+EMP011,Arjun Malhotra,Engineering,2026-09-08,Absent,Employee marked Absent
+EMP007,Karthik Menon,Sales,2026-09-09,Late,"Late arrival recorded (Login: 09:25, Official: 09:00)"
+EMP003,Rohan Verma,Operations,2026-09-10,Absent,Employee marked Absent
+EMP006,Ananya Iyer,Unassigned,2026-09-10,Absent,Employee marked Absent
+EMP001,Aarav Sharma,Engineering,2026-09-14,Absent,Employee marked Absent
+EMP003,Rohan Verma,Operations,2026-09-14,Absent,Employee marked Absent
+EMP001,Aarav Sharma,Engineering,2026-09-15,Absent,Employee marked Absent
+EMP003,Rohan Verma,Operations,2026-09-15,Absent,Employee marked Absent
+EMP005,Vikram Rao,Finance,2026-09-15,Absent,Employee marked Absent
+EMP009,Siddharth Das,IT Support,2026-09-15,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP012,Divya Menon,Finance,2026-09-15,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP003,Rohan Verma,Operations,2026-09-16,Absent,Employee marked Absent
+EMP007,Karthik Menon,Sales,2026-09-16,Absent,Employee marked Absent
+EMP003,Rohan Verma,Operations,2026-09-18,Absent,Employee marked Absent
+EMP011,Arjun Malhotra,Engineering,2026-09-18,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP012,Divya Menon,Finance,2026-09-18,Absent,Employee marked Absent
+EMP007,Karthik Menon,Sales,2026-09-21,Late,"Late arrival recorded (Login: 09:25, Official: 09:00)"
+EMP002,Priya Nair,Engineering,2026-09-22,Absent,Employee marked Absent
+EMP003,Rohan Verma,Operations,2026-09-22,Absent,Employee marked Absent
+EMP005,Vikram Rao,Finance,2026-09-22,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP006,Ananya Iyer,Unassigned,2026-09-22,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP007,Karthik Menon,Sales,2026-09-22,Late,"Late arrival recorded (Login: 09:25, Official: 09:00)"
+EMP003,Rohan Verma,Operations,2026-09-24,Absent,Employee marked Absent
+EMP007,Karthik Menon,Sales,2026-09-29,Late,"Late arrival recorded (Login: 09:25, Official: 09:00)"
+EMP002,Priya Nair,Engineering,2026-09-30,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP003,Rohan Verma,Operations,2026-09-30,Absent,Employee marked Absent
+EMP007,Karthik Menon,Sales,2026-09-30,Late,"Late arrival recorded (Login: 09:25, Official: 09:00)"
+EMP012,Divya Menon,Finance,2026-09-30,Absent,Employee marked Absent
+EMP001,Aarav Sharma,Engineering,2026-10-05,Absent,Employee marked Absent
+EMP003,Rohan Verma,Operations,2026-10-05,Absent,Employee marked Absent
+EMP006,Ananya Iyer,Unassigned,2026-10-05,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP007,Karthik Menon,Sales,2026-10-05,Late,"Late arrival recorded (Login: 09:25, Official: 09:00)"
+EMP008,Meera Joshi,Marketing,2026-10-05,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP003,Rohan Verma,Operations,2026-10-06,Absent,Employee marked Absent
+EMP007,Karthik Menon,Sales,2026-10-06,Absent,Employee marked Absent
+EMP007,Karthik Menon,Sales,2026-10-08,Late,"Late arrival recorded (Login: 09:25, Official: 09:00)"
+EMP007,Karthik Menon,Sales,2026-10-09,Late,"Late arrival recorded (Login: 09:25, Official: 09:00)"
+EMP010,Neha Gupta,Product,2026-10-12,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP003,Rohan Verma,Operations,2026-10-13,Absent,Employee marked Absent
+EMP007,Karthik Menon,Sales,2026-10-13,Late,"Late arrival recorded (Login: 09:25, Official: 09:00)"
+EMP011,Arjun Malhotra,Engineering,2026-10-13,Absent,Employee marked Absent
+EMP002,Priya Nair,Engineering,2026-10-14,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP003,Rohan Verma,Operations,2026-10-14,Absent,Employee marked Absent
+EMP009,Siddharth Das,IT Support,2026-10-14,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP003,Rohan Verma,Operations,2026-10-15,Absent,Employee marked Absent
+EMP007,Karthik Menon,Sales,2026-10-15,Late,"Late arrival recorded (Login: 09:25, Official: 09:00)"
+EMP008,Meera Joshi,Marketing,2026-10-16,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP001,Aarav Sharma,Engineering,2026-10-19,Absent,Employee marked Absent
+EMP003,Rohan Verma,Operations,2026-10-19,Absent,Employee marked Absent
+EMP007,Karthik Menon,Sales,2026-10-20,Low Working Hours,Worked 6.50 hrs (minimum expected: 7.50 hrs)
+EMP003,Rohan Verma,Operations,2026-10-21,Absent,Employee marked Absent
+EMP007,Karthik Menon,Sales,2026-10-21,Late,"Late arrival recorded (Login: 09:25, Official: 09:00)"
+EMP007,Karthik Menon,Sales,2026-10-22,Low Working Hours,Worked 6.50 hrs (minimum expected: 7.50 hrs)
+EMP003,Rohan Verma,Operations,2026-10-23,Absent,Employee marked Absent
+EMP007,Karthik Menon,Sales,2026-10-26,Absent,Employee marked Absent
+EMP003,Rohan Verma,Operations,2026-10-27,Absent,Employee marked Absent
+EMP006,Ananya Iyer,Unassigned,2026-10-27,Absent,Employee marked Absent
+EMP007,Karthik Menon,Sales,2026-10-27,Late,"Late arrival recorded (Login: 09:25, Official: 09:00)"
+EMP011,Arjun Malhotra,Engineering,2026-10-27,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP012,Divya Menon,Finance,2026-10-27,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP006,Ananya Iyer,Unassigned,2026-10-28,Absent,Employee marked Absent
+EMP007,Karthik Menon,Sales,2026-10-28,Late,"Late arrival recorded (Login: 09:25, Official: 09:00)"
+EMP007,Karthik Menon,Sales,2026-10-30,Late,"Late arrival recorded (Login: 09:25, Official: 09:00)"
+EMP003,Rohan Verma,Operations,2026-11-02,Absent,Employee marked Absent
+EMP007,Karthik Menon,Sales,2026-11-02,Absent,Employee marked Absent
+EMP003,Rohan Verma,Operations,2026-11-03,Absent,Employee marked Absent
+EMP006,Ananya Iyer,Unassigned,2026-11-03,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP007,Karthik Menon,Sales,2026-11-03,Low Working Hours,Worked 6.50 hrs (minimum expected: 7.50 hrs)
+EMP007,Karthik Menon,Sales,2026-11-04,Late,"Late arrival recorded (Login: 09:25, Official: 09:00)"
+EMP008,Meera Joshi,Marketing,2026-11-04,Absent,Employee marked Absent
+EMP001,Aarav Sharma,Engineering,2026-11-05,Absent,Employee marked Absent
+EMP003,Rohan Verma,Operations,2026-11-06,Absent,Employee marked Absent
+EMP005,Vikram Rao,Finance,2026-11-06,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP002,Priya Nair,Engineering,2026-11-09,Absent,Employee marked Absent
+EMP003,Rohan Verma,Operations,2026-11-09,Absent,Employee marked Absent
+EMP002,Priya Nair,Engineering,2026-11-10,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP006,Ananya Iyer,Unassigned,2026-11-11,Absent,Employee marked Absent
+EMP007,Karthik Menon,Sales,2026-11-11,Absent,Employee marked Absent
+EMP006,Ananya Iyer,Unassigned,2026-11-12,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP007,Karthik Menon,Sales,2026-11-12,Absent,Employee marked Absent
+EMP007,Karthik Menon,Sales,2026-11-13,Late,"Late arrival recorded (Login: 09:25, Official: 09:00)"
+EMP002,Priya Nair,Engineering,2026-11-16,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP007,Karthik Menon,Sales,2026-11-16,Absent,Employee marked Absent
+EMP003,Rohan Verma,Operations,2026-11-17,Absent,Employee marked Absent
+EMP007,Karthik Menon,Sales,2026-11-17,Late,"Late arrival recorded (Login: 09:25, Official: 09:00)"
+EMP012,Divya Menon,Finance,2026-11-17,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP001,Aarav Sharma,Engineering,2026-11-18,Absent,Employee marked Absent
+EMP003,Rohan Verma,Operations,2026-11-18,Absent,Employee marked Absent
+EMP007,Karthik Menon,Sales,2026-11-18,Absent,Employee marked Absent
+EMP012,Divya Menon,Finance,2026-11-18,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP007,Karthik Menon,Sales,2026-11-19,Late,"Late arrival recorded (Login: 09:25, Official: 09:00)"
+EMP007,Karthik Menon,Sales,2026-11-20,Absent,Employee marked Absent
+EMP012,Divya Menon,Finance,2026-11-20,Absent,Employee marked Absent
+EMP001,Aarav Sharma,Engineering,2026-11-23,Absent,Employee marked Absent
+EMP012,Divya Menon,Finance,2026-11-23,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP002,Priya Nair,Engineering,2026-11-24,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP010,Neha Gupta,Product,2026-11-24,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP003,Rohan Verma,Operations,2026-11-25,Absent,Employee marked Absent
+EMP009,Siddharth Das,IT Support,2026-11-25,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP010,Neha Gupta,Product,2026-11-25,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP002,Priya Nair,Engineering,2026-11-26,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP003,Rohan Verma,Operations,2026-11-26,Absent,Employee marked Absent
+EMP007,Karthik Menon,Sales,2026-11-26,Late,"Late arrival recorded (Login: 09:25, Official: 09:00)"
+EMP001,Aarav Sharma,Engineering,2026-11-27,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP001,Aarav Sharma,Engineering,2026-11-30,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP002,Priya Nair,Engineering,2026-11-30,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP007,Karthik Menon,Sales,2026-12-01,Low Working Hours,Worked 6.50 hrs (minimum expected: 7.50 hrs)
+EMP009,Siddharth Das,IT Support,2026-12-01,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP001,Aarav Sharma,Engineering,2026-12-03,Absent,Employee marked Absent
+EMP003,Rohan Verma,Operations,2026-12-03,Absent,Employee marked Absent
+EMP001,Aarav Sharma,Engineering,2026-12-04,Absent,Employee marked Absent
+EMP007,Karthik Menon,Sales,2026-12-04,Absent,Employee marked Absent
+EMP009,Siddharth Das,IT Support,2026-12-04,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP010,Neha Gupta,Product,2026-12-04,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP007,Karthik Menon,Sales,2026-12-07,Late,"Late arrival recorded (Login: 09:25, Official: 09:00)"
+EMP012,Divya Menon,Finance,2026-12-07,Absent,Employee marked Absent
+EMP007,Karthik Menon,Sales,2026-12-08,Late,"Late arrival recorded (Login: 09:25, Official: 09:00)"
+EMP010,Neha Gupta,Product,2026-12-08,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP003,Rohan Verma,Operations,2026-12-09,Absent,Employee marked Absent
+EMP003,Rohan Verma,Operations,2026-12-10,Absent,Employee marked Absent
+EMP007,Karthik Menon,Sales,2026-12-10,Absent,Employee marked Absent
+EMP012,Divya Menon,Finance,2026-12-10,Late,"Late arrival recorded (Login: 09:15, Official: 09:00)"
+EMP003,Rohan Verma,Operations,2026-12-11,Absent,Employee marked Absent
+EMP002,Priya Nair,Engineering,2026-12-14,Absent,Employee marked Absent
+EMP007,Karthik Menon,Sales,2026-12-14,Late,"Late arrival recorded (Login: 09:25, Official: 09:00)"
+EMP007,Karthik Menon,Sales,2026-12-15,Absent,Employee marked Absent
+EMP008,Meera Joshi,Marketing,2026-12-15,Absent,Employee marked Absent
+EMP003,Rohan Verma,Operations,Overall,Low Attendance,Attendance 58.89% is below threshold of 75.00%

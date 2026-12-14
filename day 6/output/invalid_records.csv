@@ -1,0 +1,9 @@
+employee_id,employee_name,date,status,login_time,logout_time,hours_worked,department,invalid_reason
+EMP010,Neha Gupta,2026-08-19,Present,09:10,17:40,,Product,Duplicate attendance record for employee 'EMP010' on 2026-08-19
+EMP011,Arjun Malhotra,2026-09-16,Present,09:12,17:45,,Engineering,Duplicate attendance record for employee 'EMP011' on 2026-09-16
+,Missing ID User,2026-08-26,Present,09:00,17:00,,Engineering,Missing employee_id
+EMP013,,2026-09-02,Present,09:00,17:00,,Sales,Missing employee_name
+EMP014,Bad Date User,2026-99-99,Present,09:00,17:00,,Operations,Invalid date format: '2026-99-99'
+EMP015,Reversed Time User,2026-09-30,Present,18:00,09:00,,Engineering,Logout time (09:00) is earlier than login time (18:00)
+EMP016,Bad Status User,2026-10-21,HalfDay,09:00,13:00,,HR,Unsupported attendance status: 'HalfDay'
+EMP017,Negative Hours User,2026-11-18,Present,09:00,17:00,-3.0,Finance,Invalid or negative hours_worked: '-3.0'
